@@ -1,0 +1,30 @@
+{
+  "name": "restaurant-cost-control",
+  "version": "5.0.0",
+  "description": "\u0646\u0638\u0627\u0645 \u0631\u0642\u0627\u0628\u0629 \u062a\u0643\u0627\u0644\u064a\u0641 \u0627\u0644\u0645\u0637\u0627\u0639\u0645 \u2014 Multi-Branch ERP + HR",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/__tests__/stores.test.mjs && node --test src/__tests__/calcEngine.test.mjs",
+    "test:watch": "node --test --watch src/__tests__/calcEngine.test.mjs",
+    "test:calc": "node --test src/__tests__/calcEngine.test.mjs",
+    "test:stores": "node --test src/__tests__/stores.test.mjs",
+    "test:watch:calc": "node --test --watch src/__tests__/calcEngine.test.mjs",
+    "test:all": "node --test src/__tests__/*.mjs",
+    "test:validators": "node --test src/__tests__/validators.test.mjs",
+    "test:wal": "node --test src/__tests__/wal.test.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "zustand": "^4.5.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}

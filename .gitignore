@@ -1,0 +1,36 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+server/node_modules/
+
+# ── Environment & Secrets ─────────────────────────────────────
+.env
+server/.env
+*.env
+.env.local
+.env.production
+.env.staging
+
+# ── Database config (contains encrypted credentials) ─────────
+server/config/database.json
+
+# ── Build output ──────────────────────────────────────────────
+dist/
+build/
+.vite/
+
+# ── Logs ──────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ── OS & Editor ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+
+# ── Test coverage ─────────────────────────────────────────────
+coverage/
+.nyc_output/
